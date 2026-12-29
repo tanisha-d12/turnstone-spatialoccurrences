@@ -6,7 +6,7 @@ This project's main goal is to perform ecological spatial analysis and visualiza
 
 [eBird]([https://ebird.org/explore]) is one of the major platforms which stores data recorded manually. The database is vastly used for ecological studies such as understanding migratory patterns of birds. If you have an active eBird account (which I highly encourage you to make), you can access the basic eBird database called [EBD](https://ebird.org/data/download/ebd). Here, you need to place a request for the dataset you want and filter which species, time range, and locality you want to look at. You should get the data in 1-2 days' time, depending on the size.
 
-Once you get the data on your email id, you can download the zip file. Here, the data will be in .txt format. Please load the data on excel and save the workbook in .csv format. CSVs are the most widely used files for data analysis especially while working with lat long based data. I have added the .csv files necessary for running the code. 
+Once you get the data on your email id, you can download the zip file. Here, the data will be in .txt format. Please load the data on excel and save the workbook in .csv format. CSVs are the most widely used files for data analysis especially while working with lat long based data.
 
 # **Part 2: Using GBIF**
 
@@ -23,4 +23,8 @@ I would sincerely like to thank Ujaval Gandhi and the Spatial Thoughts team for 
 
 # **Citations**
 
-
+1. eBird Basic Dataset. Version: EBD_relNov-2026. Cornell Lab of Ornithology, Ithaca, New York. Nov 2026.
+2. Cornell Lab of Ornithology. Ruddy Turnstone (Arenaria interpres). eBird. [https://ebird.org/species/rudtur](https://ebird.org/species/rudtur)
+3. GBIF.org (Accessed 29 November 2026). Occurrence records for Ruddy Turnstone (_Arenaria interpres_) retrieved via the GBIF API using `pygbif`. https://gbif.org
+4. BirdLife International. (2024). Arenaria interpres (Ruddy Turnstone). The IUCN Red List of Threatened Species 2024. [https://www.iucnredlist.org/species/22693336/254413189](https://www.iucnredlist.org/species/22693336/254413189)
+5. A.P, Rashiba & K., Jishnu & H., Byju & C.T, Shifa & Anand, Jasmine & Vichithra, K. & Xu, Yanjie & Nefla, Aymen & Muzaffar, Sabir Bin & K.M, Aarif & K.A, Rubeena. (2022). The Paradox of Shorebird Diversity and Abundance in the West Coast and East Coast of India: A Comparative Analysis. Diversity. 14. 22. 10.3390/d14100885.  
