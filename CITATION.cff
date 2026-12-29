@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this software or analysis, please cite both this repository and the underlying GBIF data and pygbif package."
+title: "Ruddy Turnstone (Arenaria interpres) Occurrence Analysis"
+authors:
+  - family-names: "Dawane"
+    given-names: "Tanisha"
+date-released: 2026-12-29
+url: "https://github.com"
+references:
+  - type: software
+    title: "pygbif: GBIF Python client"
+    authors:
+      - family-names: "Chamberlain"
+        given-names: "Scott"
+      - family-names: "Forkel"
+        given-names: "Robert"
+      - family-names: "Legind"
+        given-names: "Jan"
+      - family-names: "Van Hoey"
+        given-names: "Stijn"
+      - family-names: "Desmet"
+        given-names: "Peter"
+      - family-names: "Noé"
+        given-names: "Nicolas"
+    version: "0.7.0"
+    year: 2026
+    url: "https://github.com"
+  - type: dataset
+    title: "GBIF Occurrence Data for Ruddy Turnstone (Arenaria interpres)"
+    authors:
+      - name: "GBIF.org"
+    year: 2026
+    url: "https://gbif.org"
