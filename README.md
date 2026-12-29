@@ -1,18 +1,26 @@
-**Project Description**
+# **Project Description**
 
 This project's main goal is to perform ecological spatial analysis and visualization using python. For this I have specifically used a Near Threatened Species marked as per the IUCN Red list category called the Ruddy Turnstone: _Arenaria interpres_ found along the coasts of India. There are two ways discussed in this project to map the occurrences of bird species. I have mentioned both the procedures as Part 1 and Part 2. Part 1 explores how to directly download the bird occurrence data from eBird database, and Part 2 explores how to use GBIF to extract data directly from the platform without downloading data for a particular species. This code can also be used for conservation initiatives using citizen science data.
 
-**Part 1: Using eBird data**
+# **Part 1: Using eBird data**
 
 [eBird]([https://ebird.org/explore]) is one of the major platforms which stores data recorded manually. The database is vastly used for ecological studies such as understanding migratory patterns of birds. If you have an active eBird account (which I highly encourage you to make), you can access the basic eBird database called [EBD](https://ebird.org/data/download/ebd). Here, you need to place a request for the dataset you want and filter which species, time range, and locality you want to look at. You should get the data in 1-2 days' time, depending on the size.
 
 Once you get the data on your email id, you can download the zip file. Here, the data will be in .txt format. Please load the data on excel and save the workbook in .csv format. CSVs are the most widely used files for data analysis especially while working with lat long based data. I have added the .csv files necessary for running the code. 
 
-**Part 2: Using GBIF**
+# **Part 2: Using GBIF**
 
 [GBIF](https://www.gbif.org/) stands for the Global Biodiversity Information Facility. Like eBird, it stores data of various species which have been recorded manually. However, GBIF stores data from various platforms such as iNat as well. Currently, GBIF also provides a python package called `pygbif` which allows us to directly call and use any species data.
 You can learn more about the GBIF platform and how to use data from it here: [Data Use GBIF](https://techdocs.gbif.org/en/data-use)
 
-**Results**
+# **Results**
 
 The output is an interactive map showing the various occurrence points recorded by humans. Thus, it is important to note that these points are all manually and are subject to error. This project is just a way to understand how we can use python to create basic maps to show ecological vector data.
+
+# **Acknowledgements**
+
+I would sincerely like to thank Ujaval Gandhi and the Spatial Thoughts team for their [Python Foundation Courses for Spatial Analysis](https://spatialthoughts.com/courses/python-foundation-for-spatial-analysis/). All of the coursework and learning material used for this project has been through the foundational course with some modules taken up from the [Mapping and Data Visualization in Python course]((https://spatialthoughts.com/courses/python-dataviz/))
+
+# **Citations**
+
+
