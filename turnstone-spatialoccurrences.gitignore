@@ -1,0 +1,53 @@
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb/
+.venv/
+venv/
+.env/
+.ipynb_checkpoints/
+
+#Secrets 
+.env
+*credentials*
+*secret* 
+
+#Images
+*.jpg
+*.jpeg
+*.svg
+*.png
+
+#Data
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.json
+*.geojson
+*.gpkg
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.tif
+*.tiff
+*.parquet
+*.zip
+*.tar.gz
+
+#Map Outputs
+outputs/*html
+!outputs/final_map.html
+
+# Colab / Drive artifacts
+sample_data/
+drive/
+.gdrive/
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
