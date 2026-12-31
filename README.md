@@ -1,6 +1,6 @@
 # **Project Description**
 
-This project's main goal is to perform ecological spatial analysis and visualization using python. For this I have specifically used a Near Threatened Species marked as per the IUCN Red list category called the Ruddy Turnstone: _Arenaria interpres_ found along the coasts of India. Over the past few years there has been a steady decline in shorebirds in India due to various anthropogenic reasons. Some of the important papers highlighting this issue have been cited on this page. 
+This project's main goal is to perform ecological spatial analysis and visualization using python. For this I have specifically used a Near Threatened Species marked as per the IUCN Red list category called the Ruddy Turnstone: _Arenaria interpres_ found along the coasts of India. Over the past few years there has been a steady decline in shorebirds in India due to various anthropogenic reasons. Some of the important papers highlighting this issue have been cited on this page. This project looks at the changes in the turnstone's spatial occurrence points in two seperate years.  
 
 There are two ways discussed in this project to map the occurrences of bird species. I have mentioned both the procedures as Part 1 and Part 2. Part 1 explores how to directly download the bird occurrence data from eBird database, and Part 2 explores how to use GBIF to extract data directly from the platform without downloading data for a particular species. This code can also be used for conservation initiatives using citizen science data.
 
