@@ -24,7 +24,7 @@ The output is an interactive map showing the various occurrence points recorded 
 
 # **Acknowledgements**
 
-# This project uses: 
+### This project uses: 
 
 1. `pandas` and `geopandas` : distributed under 3-Clause BSD License
 2. `folium` and `pygbif` : distributed under MIT License
