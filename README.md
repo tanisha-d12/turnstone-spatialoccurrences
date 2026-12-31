@@ -6,7 +6,7 @@ There are two ways discussed in this project to map the occurrences of bird spec
 
 # **Part 1: Using eBird data**
 
-[eBird]([https://ebird.org/explore]) is one of the major platforms which stores data recorded manually. The database is vastly used for ecological studies such as understanding migratory patterns of birds. If you have an active eBird account (which I highly encourage you to make), you can access the basic eBird database called [EBD](https://ebird.org/data/download/ebd). Here, you need to place a request for the dataset you want and filter which species, time range, and locality you want to look at. You should get the data in 1-2 days' time, depending on the size.
+[eBird](https://ebird.org/explore) is one of the major platforms which stores data recorded manually. The database is vastly used for ecological studies such as understanding migratory patterns of birds. If you have an active eBird account (which I highly encourage you to make), you can access the basic eBird database called [EBD](https://ebird.org/about/download-ebird-data-products). Here, you need to place a request for the dataset you want and filter which species, time range, and locality you want to look at. You should get the data in 1-2 days' time, depending on the size.
 
 Once you get the data on your email id, you can download the zip file. Here, the data will be in .txt format. Please load the data on excel and save the workbook in .csv format. CSVs are the most widely used files for data analysis especially while working with lat long based data.
 
@@ -18,6 +18,7 @@ You can learn more about the GBIF platform and how to use data from it here: [Da
 # **Results**
 
 The output is an interactive map showing the various occurrence points recorded by humans. Thus, it is important to note that these points are all manually and are subject to error. This project is just a way to understand how we can use python to create basic maps to show ecological vector data.
+
 
 # **Acknowledgements**
 
