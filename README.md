@@ -2,7 +2,7 @@
 
 This project's main goal is to perform ecological spatial analysis and visualization using python. For this I have specifically used a Near Threatened Species marked as per the IUCN Red list category called the Ruddy Turnstone: _Arenaria interpres_ found along the coasts of India. Over the past few years there has been a steady decline in shorebirds in India due to various anthropogenic reasons. Some of the important papers highlighting this issue have been cited on this page. This project looks at the changes in the turnstone's spatial occurrence points in two seperate years.  
 
-There are two ways discussed in this project to map the occurrences of bird species. I have mentioned both the procedures as Part 1 and Part 2. Part 1 explores how to directly download the bird occurrence data from eBird database, and Part 2 explores how to use GBIF to extract data directly from the platform without downloading data for a particular species. This code can also be used for conservation initiatives using citizen science data.
+There are two ways discussed in this project to map the occurrences of bird species. I have mentioned both the procedures as Part 1 and Part 2. Part 1 explores how to directly download the bird occurrence data from eBird database, and Part 2 explores how to use GBIF to extract data directly from the platform without downloading data for a particular species. This code can be used for conservation initiatives using citizen science data.
 
 # **Part 1: Using eBird data**
 
@@ -41,6 +41,8 @@ I would sincerely like to thank Ujaval Gandhi and the Spatial Thoughts team for 
 5. Aarif, K.M, Rubeena, K.A, Nefla, A., Musilova, Z., Petr, M., & Muzaffar Sabir, B. (2025). Bio-concentration of hazardous metals in migrant shorebirds in a key conservation reserve and adjoining areas on the west coast of India. Ecotoxicology and Environmental Safety, 289, 117690. [https://doi.org/10.1016/j.ecoenv.2025.117690 ](https://doi.org/10.1016/j.ecoenv.2025.117690)
 6. Rashiba, A. P., Jishnu, K., Byju, H., Shifa, C. T., Anand, J., Vichithra, K., Xu, Y., Nefla, A., Muzaffar, S. Bin, Aarif, K. M., & Rubeena, K. A. (2022). The paradox of shorebird diversity and abundance in the west coast and East Coast of India: A comparative analysis. Diversity, 14(10), 885. [https://doi.org/10.3390/d14100885](https://doi.org/10.3390/d14100885?urlappend=%3Futm_source%3Dresearchgate.net%26utm_medium%3Darticle)
 
-#**License Used**
+# **License Used**
 
 This project is licensed under MIT License. 
+
+Some code debugging support was provided by AI, however, all the logic, flow, and outputs have been reviewed and worked on manually. 
