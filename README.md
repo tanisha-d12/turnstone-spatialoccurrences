@@ -44,5 +44,3 @@ I would sincerely like to thank Ujaval Gandhi and the Spatial Thoughts team for 
 # **License Used**
 
 This project is licensed under MIT License. 
-
-Some code debugging support was provided by AI, however, all the logic, flow, and outputs have been reviewed and worked on manually. 
